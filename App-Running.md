@@ -10,7 +10,7 @@ Step 4: Do "npm start". This will run the server locally.
 
 ![localhost](https://user-images.githubusercontent.com/91152845/158357894-30e0b6f2-8613-4741-89b6-5bb1b819a0d6.jpeg)
 
-![localhst1](https://user-images.githubusercontent.com/91152845/158357907-f01e504b-4290-411e-bbc9-65f780b74de9.jpeg)
+![localhst1](https://user-images.githubusercontent.com/91152845/158358188-b8e3e6bd-80b4-4877-823d-15523d09b056.jpeg)
 
 Step 5: Push your code to the github repository and make it public
 
