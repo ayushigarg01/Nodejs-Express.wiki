@@ -24,4 +24,5 @@
 
 **7. Add data to the db by using insert document tab.**
 
-![Screenshot (52)](https://user-images.githubusercontent.com/91152845/158332580-3ecd6db1-5493-4285-a776-54c97b87cd76.png)
+![WhatsApp Image 2022-03-15 at 3 14 20 AM](https://user-images.githubusercontent.com/91152845/158356249-40663ccb-4d10-46dd-bed0-911e17d23b95.jpeg)
+
