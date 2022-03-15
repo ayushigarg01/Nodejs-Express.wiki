@@ -15,6 +15,8 @@ Step 4: Do "npm start". This will run the server locally.
 
 Step 5: Push your code to the github repository and make it public
 
+Screenshot of Heroku application -
+
 ![WhatsApp Image 2022-03-15 at 3 10 37 AM (1)](https://user-images.githubusercontent.com/91152845/158355817-4691b390-fa45-41fc-8643-a9b99505f7ea.jpeg)
 
 ![WhatsApp Image 2022-03-15 at 3 10 37 AM](https://user-images.githubusercontent.com/91152845/158355821-99431936-987d-4c4a-89d2-aae1108fab4d.jpeg)
