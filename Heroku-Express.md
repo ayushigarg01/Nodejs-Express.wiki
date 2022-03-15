@@ -8,9 +8,10 @@ Step 3: Create database for this app using mongodb atlas and also create collect
 
 Step 4: Do "npm start". This will run the server locally.
 
-![Screenshot (48)](https://user-images.githubusercontent.com/91152845/158329157-5c22c735-3524-4611-abef-5d1b6e7b7f60.png)
+![WhatsApp Image 2022-03-15 at 3 03 24 AM](https://user-images.githubusercontent.com/91152845/158354142-0bdb32ea-447e-455a-8edc-690016860787.jpeg)
 
-![Screenshot (47)](https://user-images.githubusercontent.com/91152845/158329194-bf46459f-d017-4664-8b06-4af5ef809102.png)
+![WhatsApp Image 2022-03-15 at 3 03 24 AM (1)](https://user-images.githubusercontent.com/91152845/158354139-c6244a7c-bf32-4e95-8556-721c82d0f632.jpeg)
+
 
 Step 5: Push your code to the github repository and make it public
 
