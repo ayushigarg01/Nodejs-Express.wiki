@@ -24,5 +24,4 @@
 
 **7. Add data to the db by using insert document tab.**
 
-![WhatsApp Image 2022-03-15 at 3 14 20 AM](https://user-images.githubusercontent.com/91152845/158356249-40663ccb-4d10-46dd-bed0-911e17d23b95.jpeg)
-
+![Databse](https://user-images.githubusercontent.com/91152845/158356549-8895820f-9004-4b3b-ba82-9ce39e5c0db8.jpeg)
